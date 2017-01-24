@@ -23,8 +23,8 @@ import java.util.Observable;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 
-public class NoteManager extends Observable {
-  private static final String TAG = NoteManager.class.getSimpleName();
+public class DocsManager extends Observable {
+  private static final String TAG = DocsManager.class.getSimpleName();
   private final KeepDatabase mKD;
 
   private ConcurrentMap<String, Doc> mDocs = new ConcurrentHashMap<String, Doc>();
@@ -36,7 +36,7 @@ public class NoteManager extends Observable {
   private String mToken;
   private User mCurrentUser;
 
-  public NoteManager(Context context) {
+  public DocsManager(Context context) {
     mContext = context;
     mKD = new KeepDatabase(context);
   }
